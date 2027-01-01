@@ -1,0 +1,8 @@
+/Lib
+/Scripts
+/pyvenv.cfg
+/__pycache__
+/.idea
+/chromedriver.exe
+.env
+__pycache__/

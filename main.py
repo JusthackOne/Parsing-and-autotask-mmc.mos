@@ -11,7 +11,8 @@ from selenium.webdriver.chrome.options import Options
 import telebot
 # from telebot import types
 
-from auth_data import token
+import os
+token = os.environ["BOT_TOKEN"]
 
 # Дравер работы прасинга
 def Driver(url):
@@ -28,7 +29,7 @@ def Driver(url):
         "plugins.always_open_pdf_externally": True
     }
                                            )
-    driver = webdriver.Chrome(executable_path='C:\\Users\\User\\Documents\\ALL FOLDS\\FLASK_PROJECTS\\SOME_PROJECT\\pars_work_1\\chromedriver.exe', options=chrome_options)
+    driver = webdriver.Chrome(options=chrome_options)
     driver.get(url=url)
 
     action = ActionChains(driver)
@@ -153,10 +154,3 @@ class Bot:
 
 if __name__ == '__main__':
     main()
-
-
-
-
-
-
-
